@@ -1,0 +1,6 @@
+post = input("Enter the post :")
+if("harry".lower() in post.lower()):
+    print("This post is talking about harry")
+else:
+    print("not talking about harry")    
+
